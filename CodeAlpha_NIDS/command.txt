@@ -1,0 +1,8 @@
+ip a
+sudo apt update
+sudo apt install snort -y
+snort -V
+sudo nano /etc/snort/snort.conf
+sudo nano /etc/snort/rules/local.rules
+sudo snort -A console -q -u snort -g snort -c /etc/snort/snort.conf -i eth0
+ping <Snort-Machine-IP>

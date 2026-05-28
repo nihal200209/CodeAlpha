@@ -1,0 +1,3 @@
+pip install scapy
+create  sniffer.py
+sudo python3 sniffer.py
